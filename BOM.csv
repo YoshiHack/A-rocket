@@ -1,0 +1,38 @@
+Category,Item,Qty,UnitCostUSD,Notes,Link,EstTotalUSD
+Airframe,"54mm Fiberglass Body Tube (main section, ~36"")",1,55.0,Main airframe. Consider buying longer and cutting.,,55.0
+Airframe,"54mm Fiberglass Body Tube (avionics bay, 8"")",1,15.0,Short section for electronics bay (can be cut from a longer tube).,,15.0
+Airframe,54mm Coupler Tube (for avionics bay / section joint),1,12.0,Coupler that fits inside 54mm body tube.,,12.0
+Airframe,"54mm Nose Cone (ogive, plastic or fiberglass)",1,25.0,Include a way to add ballast if needed.,,25.0
+Motor Mount,"38mm Motor Mount Tube (~15"")",1,12.0,Motor tube sized for 38mm motors.,,12.0
+Motor Mount,"Centering Rings 54mm-to-38mm, 1/4"" plywood or G10 (set of 2)",1,12.0,Forward + aft centering rings.,,12.0
+Motor Mount,Thrust Ring / Motor Tube Thrust Stop,1,6.0,Prevents motor from sliding forward; can be a glued ring.,,6.0
+Motor Mount,"Motor retention: #6-32 stainless machine screws (1/2""–3/4"")",2,0.75,"Two bolts, 180° apart.",,1.5
+Motor Mount,Motor retention: #6-32 T-nuts (blind nuts),2,0.6,Epoxy in place to prevent spinning.,,1.2
+Motor Mount,Washers for #6 screws (optional),2,0.1,Spreads load on bolt heads.,,0.2
+Fins,"G10 Fiberglass Fin Stock, 1/4"" thick (enough for 3 fins)",1,35.0,Cut 3 trapezoidal fins + tabs (TTW).,,35.0
+Fins,Fin alignment jig (optional),1,10.0,Helps keep fins straight; can DIY from cardboard/wood.,,10.0
+Launch,1010 Rail Buttons (pair) + screws,1,6.0,Recommended for club rails.,,6.0
+Recovery,"Ripstop Nylon Parachute (24""–30"" depending on final weight)",1,20.0,Choose size to target ~15–20 mph descent.,,20.0
+Recovery,"Nomex Heat Shield / Chute Protector (24""+)",1,12.0,Protects chute from ejection gases.,,12.0
+Recovery,Kevlar Shock Cord Leader (10–15 ft),1,15.0,Heat-resistant section near motor.,,15.0
+Recovery,Elastic Shock Cord (15–20 ft),1,12.0,Reduces shock loads; attach after Kevlar leader.,,12.0
+Recovery,Swivel + Quick Links (heavy duty),2,4.0,Two quick links + one swivel typical.,,8.0
+Avionics,Jolly Logic AltimeterTwo,1,80.0,Primary flight logging (altitude/speed/history).,,80.0
+Avionics,Loud Beeper (self-powered or battery),1,12.0,Helps find rocket after landing.,,12.0
+Avionics,Magnetic arming switch (reed/hall + mount),1,18.0,Clean arming without exterior toggle hole.,,18.0
+Avionics,Avionics sled (print-on-demand or plywood),1,15.0,Mount AltimeterTwo + beeper securely.,,15.0
+Avionics,"Threaded rod (all-thread) for avionics bay (e.g., 3x 6-32 or 8-32)",3,1.5,3 rods + nuts/washers to clamp bulkheads.,,4.5
+Avionics,Nuts & washers for avionics bay threaded rod,1,6.0,Assorted hardware.,,6.0
+Avionics,Bulkheads for avionics bay (54mm) (2 pcs),1,14.0,Plywood/G10 or print-on-demand.,,14.0
+Avionics,Small foam padding (shock isolation),1,3.0,Protect electronics from impact.,,3.0
+Build Supplies,Epoxy (structural) + mixing supplies,1,20.0,"For motor mount, fins, fillets.",,20.0
+Build Supplies,"Sandpaper, alcohol wipes, masking tape",1,10.0,Surface prep and finishing.,,10.0
+Build Supplies,"Drill bits (vent holes, rail buttons, retention bolts)",1,6.0,If you don't already have them.,,6.0
+SUMMARY,Airframe subtotal,,,,,107.0
+SUMMARY,Avionics subtotal,,,,,152.5
+SUMMARY,Build Supplies subtotal,,,,,36.0
+SUMMARY,Fins subtotal,,,,,45.0
+SUMMARY,Launch subtotal,,,,,6.0
+SUMMARY,Motor Mount subtotal,,,,,32.9
+SUMMARY,Recovery subtotal,,,,,67.0
+SUMMARY,Estimated grand total,,,,,446.4
